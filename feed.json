@@ -1,1 +1,14 @@
-{}
+{
+ "plugin_mac": {
+  "version": "2026.12.08",
+  "url": "https://github.com/afrevo/talkchain-updates/releases/download/v2026.12.08/TalkChain-2026.12.08.pkg",
+  "sha256": "a599b9a490a797e4b60418b2a28b1541312cf22ab44a74c1a4c4e9957cf17ec4",
+  "notes": "TalkChain 2026.12.08."
+ },
+ "plugin_win": {
+  "version": "2026.12.08",
+  "url": "https://github.com/afrevo/talkchain-updates/releases/download/v2026.12.08/TalkChain-Setup-2026.12.08.exe",
+  "sha256": "890cee0ea70a4f7ec5ac43d25b30f931da9830347d6c852c72864514d23583f1",
+  "notes": "TalkChain 2026.12.08."
+ }
+}
